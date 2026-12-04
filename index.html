@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAHA AI — Autonomous Intelligence Platform</title>
+  
+  <meta name="description" content="MAHA AI is a unified autonomous AI workspace by Hubdar Hussain, powered by Google Gemini for intelligent workflows, research, document intelligence, cybersecurity forensics, and deliverable creation.">
+  <meta name="theme-color" content="#0284C7">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="assets/maha_avatar_round.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <!-- Inter & Mono Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Core Light Theme & Component Stylesheets -->
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <style>
+    /* Inline Zero-Flash Clean Light Baseline */
+    html, body {
+      background-color: #F5F8FC;
+      color: #142B4A;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+  </style>
+
+  <script>
+    // Fail-safe error diagnostic overlay
+    window.addEventListener('error', function(e) {
+      console.error('MAHA AI Initialization Error:', e);
+      var main = document.getElementById('main-view');
+      if (main && (!main.innerHTML || main.innerHTML.trim() === '')) {
+        main.innerHTML = '<div style="max-width:560px;margin:80px auto;padding:28px;background:#FFFFFF;border:1px solid #CBD5E1;border-radius:14px;text-align:center;box-shadow:0 10px 30px rgba(11,29,66,0.1);">' +
+          '<img src="assets/maha_avatar_round.png" alt="Maha AI" style="width:48px;height:48px;border-radius:12px;margin-bottom:12px;" />' +
+          '<h3 style="color:#0B1D42;margin-bottom:8px;">MAHA AI Initialization Notice</h3>' +
+          '<p style="color:#64748B;font-size:0.875rem;margin-bottom:16px;">' + (e.message || 'Initialization issue') + '</p>' +
+          '<button onclick="localStorage.clear();location.reload();" style="background:#F59A16;color:#ffffff;border:none;padding:10px 22px;border-radius:8px;font-weight:700;cursor:pointer;">Reset & Reload</button>' +
+        '</div>';
+      }
+    });
+  </script>
+</head>
+<body>
+  <canvas id="sw-mesh-bg" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
+  <div id="header-root"></div>
+  <main id="main-view"></main>
+  <div id="floating-root"></div>
+  <div id="modal-root"></div>
+
+  <!-- Three.js for Stage 4 3D Monitoring & Complete Universal Bundle -->
+  <script src="js/three.min.js"></script>
+  <script src="js/app.bundle.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('/sw.js').catch(function() {});
+      });
+    }
+  </script>
+</body>
+</html>

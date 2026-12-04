@@ -1,0 +1,25 @@
+{
+  "name": "MAHA AI — Autonomous Intelligence Workspace",
+  "short_name": "MAHA AI",
+  "description": "Unified AI Workspace by Hubdar Hussain featuring Assistant, Intelligent Workflow, Security Lab, Mission Mode, Deep Research, Document Intelligence, and Creation Studio.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
